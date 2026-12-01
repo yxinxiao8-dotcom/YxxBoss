@@ -1,0 +1,110 @@
+{
+ "big-burger": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/5e29105e-image.jpg",
+  [
+   300,
+   335,
+   452,
+   478
+  ]
+ ],
+ "muffin": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/5e29105e-image.jpg",
+  [
+   472,
+   335,
+   625,
+   478
+  ]
+ ],
+ "fish-burger": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/5e29105e-image.jpg",
+  [
+   300,
+   500,
+   452,
+   645
+  ]
+ ],
+ "drumstick": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/5e29105e-image.jpg",
+  [
+   472,
+   500,
+   625,
+   645
+  ]
+ ],
+ "nuggets": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/5e29105e-image.jpg",
+  [
+   300,
+   665,
+   452,
+   790
+  ]
+ ],
+ "fries": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/a27be762-image.jpg",
+  [
+   0,
+   335,
+   118,
+   478
+  ]
+ ],
+ "wings": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/a27be762-image.jpg",
+  [
+   312,
+   375,
+   452,
+   462
+  ]
+ ],
+ "chicken-burger": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/a27be762-image.jpg",
+  [
+   480,
+   370,
+   617,
+   465
+  ]
+ ],
+ "pie": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/a27be762-image.jpg",
+  [
+   0,
+   500,
+   118,
+   645
+  ]
+ ],
+ "bag": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/82e8cde7-image.jpg",
+  [
+   822,
+   1022,
+   938,
+   1162
+  ]
+ ],
+ "double-cheese": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/a27be762-image.jpg",
+  [
+   312,
+   532,
+   458,
+   632
+  ]
+ ],
+ "cone": [
+  "/root/.claude/uploads/ae821f63-fdc3-5328-8ab5-b0128832b172/a27be762-image.jpg",
+  [
+   493,
+   520,
+   592,
+   645
+  ]
+ ]
+}
